@@ -4,7 +4,7 @@
 
 Account Manager is the Deskgram 2 workspace for adding, organizing, filtering, and controlling Telegram accounts. It is the infrastructure layer that helps keep account grids usable before you move into invite, messaging, parsing, or AI-driven scenarios.
 
-[Deskgram 2 Hub](https://github.com/Deskgram-2/deskgram-2-telegram-automation-en) | [Website](https://deskgram2.com/) | [Telegram Bot](https://t.me/DG2welcomebot) | [Web Preview](https://deskgram2.com/web-preview?path=%2Fapp-demo%2F&lang=en)
+[Deskgram 2 Hub](https://github.com/Deskgram-2/deskgram-2-telegram-automation-en) | [Website](https://deskgram2.com/en?utm_source=github.com&utm_medium=referral&utm_campaign=dg2_modules&utm_content=account_manager_en_home) | [Telegram Bot](https://t.me/DG2welcomebot) | [Web Preview](https://deskgram2.com/web-preview?path=%2Fapp-demo%2F&lang=en)
 ## Interactive Web Preview
 
 [![Interactive Demo](https://img.shields.io/badge/DEMO-Try_in_Browser-brightgreen?style=for-the-badge&logo=google-chrome)](https://deskgram2.com/web-preview?path=%2Fapp-demo%2Faccounts&lang=en)
@@ -37,6 +37,8 @@ Try the module interface in the browser: [Open web preview](https://deskgram2.co
 2. Group them with folders or other internal structure.
 3. Apply filters to review the needed subset.
 4. Use the prepared account grid in invite, messaging, or parsing workflows.
+
+Start with one idle account in a Test folder. Check the selected count before running a task, especially if you also manage a support team. [See how to separate test and support accounts](https://deskgram2.com/en/modules/account-manager?utm_source=github.com&utm_medium=referral&utm_campaign=dg2_modules&utm_content=account_manager_en).
 
 ## Where these prepared accounts usually go next
 
